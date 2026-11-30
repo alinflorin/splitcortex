@@ -192,8 +192,8 @@ importers:
         specifier: ^0.4.2
         version: 0.4.2
       '@fluentui/tokens':
-        specifier: 1.0.0-alpha.24
-        version: 1.0.0-alpha.24
+        specifier: 1.0.0-alpha.25
+        version: 1.0.0-alpha.25
       '@noble/ciphers':
         specifier: ^2.4.0
         version: 2.4.0
@@ -1041,8 +1041,8 @@ packages:
     resolution: {integrity: sha512-EbxYllZ7/ozONVZd425cm4XnolfW+AmSFT5aP7Jdno6oc3WrYQcHz2CO20z/2rwWwYgztmV2PXvYH+BQ8YFjqg==}
     hasBin: true
 
-  '@fluentui/tokens@1.0.0-alpha.24':
-    resolution: {integrity: sha512-YrjGQfnxBR+9o8wXyTflON3Ohsv7OrZWYLVRU+7RaiFO1gcu36iDm3WjudlVmYuWRLDO0Gmxotm6RQNhbZuEQQ==}
+  '@fluentui/tokens@1.0.0-alpha.25':
+    resolution: {integrity: sha512-4CiBaJELy/aJV0Gjkw9kZwd4fmUnm5jyvYrTbngHmT31vCMcSZ9gcm1yzJUc5/QtIZ4rEXctXJ4cXE+EQxQxZw==}
 
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
@@ -5345,7 +5345,7 @@ snapshots:
       chalk: 4.1.2
       js-yaml: 4.3.2
 
-  '@fluentui/tokens@1.0.0-alpha.24':
+  '@fluentui/tokens@1.0.0-alpha.25':
     dependencies:
       '@swc/helpers': 0.5.24
 
