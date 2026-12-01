@@ -51,7 +51,7 @@ jobs:
       - run: cargo clippy --all-targets -- -D warnings
         if: matrix.platform == 'ubuntu-22.04'
       # nextest (one process per test) writes target/nextest/ci/junit.xml, shown below as a test report per platform.
-      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2
+      - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2
         with:
           tool: cargo-nextest
       - run: cargo nextest run --profile ci
